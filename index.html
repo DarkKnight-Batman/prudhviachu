@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prudhvi and Leenanjali Wedding</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Marcellus+SC&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="world" aria-hidden="true"></canvas>
+<canvas id="petals" aria-hidden="true"></canvas>
+
+<button class="mono" id="home" aria-label="Back to the beginning">P &amp; L</button>
+<ul class="rail" id="rail" aria-label="Chapters"></ul>
+
+<main id="journey">
+  <section id="sky" data-name="The sky" style="height:110vh"></section>
+  <section id="gopuram" data-name="Gopuram" style="height:220vh"></section>
+  <section id="threshold" data-name="Threshold" style="height:170vh"></section>
+  <section id="mandapam" data-name="Mandapam" style="height:280vh"></section>
+  <section id="story" data-name="Our story" style="height:260vh"></section>
+  <section id="muhurtham" data-name="Muhurtham" style="height:200vh"></section>
+  <section id="celebrations" data-name="Celebrations" style="height:180vh"></section>
+  <section id="blessings" data-name="Blessings" style="height:260vh"></section>
+</main>
+
+<div class="cue on" data-a="-9" data-b="0.42">
+  <p class="eyebrow">The wedding of</p>
+  <h1 class="names"><span>Prudhvi</span><span class="amp">&amp;</span><span class="her">Leenanjali</span></h1>
+  <p class="line">Two families under one sky of lamps</p>
+  <p class="small" data-fill="dateLine"></p>
+  <button id="enter" style="margin-top:1.2rem">Enter the temple</button>
+</div>
+
+<div class="cue bottom" data-a="0.82" data-b="1.26"><div class="block">
+  <p class="eyebrow">Together with their families</p>
+  <p class="fullname">Prudhvi Sai Suresh Gudimetla</p>
+  <p class="line">and</p>
+  <p class="fullname">Leenanjali Maddepu</p>
+  <p class="line">invite you to their wedding</p>
+  <p class="small">Keep scrolling</p>
+</div></div>
+
+<div class="cue bottom" data-a="1.36" data-b="1.66"><div class="block"><p class="line">Every tier of the tower carries a blessing.</p></div></div>
+<div class="cue top" data-a="1.72" data-b="1.96"><div class="block"><p class="line">The door below is open for you.</p></div></div>
+
+<div class="cue top" data-a="2.08" data-b="2.9"><div class="block">
+  <p class="eyebrow">The threshold</p>
+  <h2>A muggu at the door</h2>
+  <p class="line">Rice flour is drawn on the stone before every good beginning.</p>
+  <p class="small">Tap the floor to draw it faster</p>
+</div></div>
+
+<div class="cue top" data-a="3.06" data-b="3.42"><div class="block">
+  <p class="eyebrow">The mandapam</p>
+  <h2>Walk in slowly</h2>
+  <p class="line">The lamps wake as you pass each pillar.</p>
+</div></div>
+
+<div class="cue" data-a="3.5" data-b="3.97">
+  <div class="olai">
+    <p class="eyebrow">The invitation</p>
+    <p class="line">With the blessings of our elders, we request the honour of your presence at the wedding of</p>
+    <p class="fullname">Prudhvi Sai Suresh Gudimetla</p>
+    <p class="line">with</p>
+    <p class="fullname">Leenanjali Maddepu</p>
+  </div>
+  <div class="families" style="margin-top:1rem">
+    <div class="scroll"><h3>The Gudimetla family</h3><p data-fill="groomFamily"></p></div>
+    <div class="scroll"><h3>The Maddepu family</h3><p data-fill="brideFamily"></p></div>
+  </div>
+</div>
+
+<div class="cue bottom" data-a="4.06" data-b="4.95"><div class="block">
+  <p class="eyebrow">Our story</p>
+  <div class="moment on"><h2>The beginning</h2><p class="line">A first hello that turned into a long conversation.</p></div>
+  <div class="moment"><h2>The evenings</h2><p class="line">Long walks, late talks and a city full of lights.</p></div>
+  <div class="moment"><h2>The quiet ones</h2><p class="line">Sunsets, small rituals and time that slowed down.</p></div>
+  <div class="moment"><h2>The blessings</h2><p class="line">Temple mornings, side by side.</p></div>
+  <div class="moment"><h2>The promise</h2><p class="line">Now a wedding, and every day after it.</p></div>
+  <button id="viewPhotos" style="margin-top:.6rem">View photographs</button>
+</div></div>
+
+<div class="cue" data-a="5.08" data-b="5.95" style="justify-content:space-between">
+  <div class="block">
+    <p class="eyebrow">Muhurtham</p>
+    <h2>Light the lamp</h2>
+    <p class="small">Tap to light each wick</p>
+  </div>
+  <div class="block">
+    <div class="wicks" id="wicks" aria-live="polite"></div>
+    <div class="when" id="when"><p class="line" data-fill="date"></p><p class="small" data-fill="venue"></p></div>
+  </div>
+</div>
+
+<div class="cue" data-a="6.06" data-b="6.95">
+  <p class="eyebrow">The celebrations</p>
+  <p class="small">Tap a card to turn it over</p>
+  <div class="cards" id="cards" tabindex="0" aria-label="Wedding events"></div>
+</div>
+
+<div class="cue top" data-a="7.04" data-b="7.5"><div class="block">
+  <p class="eyebrow">Your blessings</p>
+  <h2>Shower akshintalu</h2>
+  <p class="line">Tap anywhere to scatter flowers and rice over the couple.</p>
+</div></div>
+
+<div class="cue" data-a="7.56" data-b="9" style="justify-content:space-between">
+  <div class="block">
+    <p class="line">One lamp, and the whole courtyard follows.</p>
+  </div>
+  <div class="block">
+    <p class="fullname" style="font-style:italic">Prudhvi &amp; Leenanjali</p>
+    <p class="small">With love from the Gudimetla and Maddepu families</p>
+    <button id="again" style="margin-top:.6rem">Return to the beginning</button>
+  </div>
+</div>
+
+<dialog id="gallery" aria-label="Photographs">
+  <img id="gimg" alt="Prudhvi and Leenanjali together">
+  <div class="bar"><button id="gprev">Previous</button><button id="gclose">Close</button><button id="gnext">Next</button></div>
+</dialog>
+
+<script src="js/three.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
